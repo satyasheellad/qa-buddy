@@ -1,0 +1,6 @@
+# QA Buddy: design
+Purpose: answer questions from our docs and perform small actions.
+Users: me first, then my team.
+Actions (v1): create_ticket (mock), draft_test_cases, summarize_doc
+Data: PDFs converted to Markdown in /knowledge
+Rules: ask before any action; never invent answers; name the source file.
