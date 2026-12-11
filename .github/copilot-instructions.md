@@ -62,3 +62,8 @@ There is currently no build step and no configured lint command.
 - Do not edit .venv or knowledge/ by hand.
 - Any action that changes an external system (tickets, emails) must ask for approval first.
 - Explain changes in plain language. The developer is new to Python.
+
+- Run all Python, pip and pytest commands inside the project virtual environment (.venv).
+  If it is not active, activate it first with .\.venv\Scripts\Activate.ps1.
+- Git commands do not need the virtual environment.
+- Never run pip install outside .venv. New libraries must also be added to requirements.txt.

@@ -11,3 +11,8 @@ python -m venv .venv
 pip install -r requirements.txt
 python -m pytest
 ```
+
+## When to use .venv
+- Activate it for anything that starts with python or pip.
+- Git commands and file editing do not need it.
+- No (.venv) at the start of the prompt means it is off. Activate it before running Python.
