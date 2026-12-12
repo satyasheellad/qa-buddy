@@ -18,3 +18,11 @@
 - Activate with .\.venv\Scripts\Activate.ps1; (.venv) in the prompt means this terminal uses it.
 - Functions (like greet) can be imported and tested; a bare print cannot.
 - Confused me: typo Active.ps1, execution policy, wrapper lines pasted into a .py file.
+
+## Session 4: Prompt files, skills, tools (MCP)
+- Instructions = rules, always on. Prompt file = a job I start. Skill = a how-to Copilot picks up.
+- Skill folder name must match the name: line in SKILL.md.
+- MCP = a phone line from Copilot to another system (GitHub). Servers now live in
+  Chat: Open Customizations, not the Extensions panel.
+- Reads ran without a prompt; a write asked first. Skip = nothing happens. Always check the result.
+- Confused me: doubled .github folder, slash menu missing (use Chat: Run Prompt), @mcp moved.
