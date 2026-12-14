@@ -26,3 +26,11 @@
   Chat: Open Customizations, not the Extensions panel.
 - Reads ran without a prompt; a write asked first. Skip = nothing happens. Always check the result.
 - Confused me: doubled .github folder, slash menu missing (use Chat: Run Prompt), @mcp moved.
+
+## Session 5: Connect Claude
+- API is billed separately from the claude.ai subscription. The key is a password with a credit card attached.
+- Key lives in .env (ignored by Git). .env.example is the safe template.
+- Claude has no memory between calls: the program resends history. Trim it to control cost.
+- ask() is the single front door. Tests use a FakeClient and never spend credits.
+- Real answers vary, so check key facts, not exact wording.
+- Confused me: code not saved (empty or partial file) caused ImportError.
