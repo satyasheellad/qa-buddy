@@ -16,3 +16,9 @@ python -m pytest
 - Activate it for anything that starts with python or pip.
 - Git commands and file editing do not need it.
 - No (.venv) at the start of the prompt means it is off. Activate it before running Python.
+
+## Talk to QA Buddy
+1. Copy .env.example to .env and paste your own API key into it. Never commit .env.
+2. Activate the environment: .\.venv\Scripts\Activate.ps1
+3. Run: python -m src.chat
+Type reset to start over, quit to exit.
