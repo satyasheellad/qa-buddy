@@ -12,3 +12,7 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Converted documents (may be copyrighted): keep only the placeholder
+knowledge/*
+!knowledge/.gitkeep
