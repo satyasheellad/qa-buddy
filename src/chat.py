@@ -1,4 +1,4 @@
-from src.bot import ask
+from src.bot import ask, ask_docs
 
 MAX_HISTORY = 10  # keep the last 10 messages (5 exchanges)
 
@@ -9,8 +9,9 @@ def trim_history(history: list, limit: int = MAX_HISTORY) -> list:
 
 
 def main() -> None:
-    print("QA Buddy ready. Type 'reset' to start over, 'quit' to exit.")
+    print("QA Buddy ready. Commands: 'docs' (toggle document mode), 'reset', 'quit'.")
     history: list = []
+    use_docs = False
     while True:
         prompt = input("\nYou: ").strip()
         if prompt.lower() in ("quit", "exit"):
@@ -20,10 +21,15 @@ def main() -> None:
             history = []
             print("Conversation cleared.")
             continue
+        if prompt.lower() == "docs":
+            use_docs = not use_docs
+            history = []
+            print(f"Document mode {'ON' if use_docs else 'OFF'}. Conversation cleared.")
+            continue
         if not prompt:
             continue
         try:
-            answer = ask(prompt, history=history)
+            answer = (ask_docs if use_docs else ask)(prompt, history=history)
         except Exception as error:
             print(f"Sorry, something went wrong ({type(error).__name__}).")
             continue
