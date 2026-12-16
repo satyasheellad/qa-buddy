@@ -34,3 +34,8 @@
 - ask() is the single front door. Tests use a FakeClient and never spend credits.
 - Real answers vary, so check key facts, not exact wording.
 - Confused me: code not saved (empty or partial file) caused ImportError.
+
+"Always check a converter on the hardest page (tables) before trusting it."
+
+## Session 6: 
+- A starter: "A fingerprint (hash) of file contents detects changes more reliably than dates. Always test a converter on the hardest page (tables) before trusting it.

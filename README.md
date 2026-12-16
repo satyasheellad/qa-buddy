@@ -22,3 +22,7 @@ python -m pytest
 2. Activate the environment: .\.venv\Scripts\Activate.ps1
 3. Run: python -m src.chat
 Type reset to start over, quit to exit.
+
+## Keep documents in sync
+Run: python -m src.pdf_sync
+It converts new or changed PDFs, skips unchanged ones, and deletes Markdown for removed PDFs.
